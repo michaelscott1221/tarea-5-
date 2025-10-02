@@ -1,0 +1,85 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.pagina{
+    width: 90%;
+    border: 3px solid black;
+    margin: 25px;
+    padding: 10px;
+
+}
+.cabecera{
+    height: 150px;
+    border: 1px solid;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.izq{
+     padding: 5px;
+     width: 30%;
+
+}
+.derecha{
+    width: 70%;
+    height: 100%;
+    align-content: center;
+
+}
+.derecha ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+
+}
+.derecha ul li{
+    list-style-type: none;
+
+}
+.derecha ul li a{
+ text-decoration: none;
+ padding: 10px;
+ margin: 10px;
+}
+.derecha ul li a:hover{
+    background-color: black;
+    color: white;
+    border-radius: 9px;
+}
+.cuerpo{
+    margin: 10px;
+    border: 2px solid grey;
+    height: 400px;
+
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+
+}
+.cuerpo img{
+    width: 200px;
+    margin: 10px;
+}
+.peliculas{
+    margin:10px;
+    padding: 20px;
+}
+.films{
+    margin:5px;
+    padding:20px;
+}
+.films h3{
+    padding:5px;
+}
+.films ol li a:hover{
+    background-color: black;
+    color: yellow;
+    border-radius: 15px;
+
+}
